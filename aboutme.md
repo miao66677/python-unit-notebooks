@@ -1,0 +1,4 @@
+## Personal Introduction
+My name is Keyi Huang, and I am currently doing master of financial mathematics. I am interested in machine learning because it allows me to solve practical problems with code. Before starting this unit, I have some experiences with deep learning and AI-based project. I usually like to browse short videos and watch analyses from bloggers who focus on stocks, funds and the economy, then use ChatGPT to integrate the information and help me adjust the allocation of my asset portfolio. I hope to learn more models to mine financial information.
+
+My GitHub profile: [miao66677](https://github.com/miao66677)
